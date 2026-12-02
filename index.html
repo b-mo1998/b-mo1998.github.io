@@ -15,7 +15,7 @@
     <a class="signature" href="#top" aria-label="Brandon Momanyi homepage">Brandon Momanyi</a>
     <p class="byline"><span>PhD Student, University of California, Irvine</span><a href="mailto:bmomanyi@uci.edu">bmomanyi@uci.edu</a></p>
     <nav aria-label="Main navigation">
-      <a href="#current-research">Current Research</a><a href="#publications">Publications</a><a href="#software">Software</a><a href="documents/cv.pdf" aria-label="Curriculum Vitae">CV</a>
+      <a href="#current-research">Current Research</a><a href="#software">Software</a><a href="#publications">Publications</a><a href="documents/cv.pdf" aria-label="Curriculum Vitae">CV</a>
     </nav>
   </header>
   <main>
@@ -43,6 +43,24 @@
         <figcaption><em>A neon atom’s neighborhood.</em> The circles show the interaction ranges used in the simulation. The curves show how the energy of each neon pair interaction varies with separation.</figcaption>
       </figure>
     </section>
+    <section class="ruled" id="software" aria-labelledby="software-title">
+      <h2 id="software-title">Research Software I Developed</h2>
+      <div class="software">
+        <div>
+          <h3>VASP Analyzer</h3>
+          <p>VASP Analyzer reads VASP, Wannier90, and phonopy output and identifies which analyses the files support. You can edit crystal structures, see which atoms and orbitals contribute to an electronic band, and map charge density in 3D. For calculations that track atomic motion, you can follow bond lengths over time, animate phonon modes, or inspect energy barriers along reaction paths.</p>
+          <p class="links"><a href="https://github.com/b-mo1998/vasp-analyzer">View on GitHub</a><a href="https://github.com/b-mo1998/vasp-analyzer/releases">Releases</a></p>
+        </div>
+        <figure class="lattice software-lattice">
+        <img src="assets/graphene.png" width="1134" height="948" alt="Oblique view of a graphene honeycomb lattice. Two red arrows span a primitive cell.">
+        <figcaption><em>Graphene example depicted below.</em></figcaption>
+        </figure>
+      </div>
+      <figure class="screen">
+        <a href="assets/vasp-analyzer-md.png" aria-label="Open full-size screenshot of VASP Analyzer"><img src="assets/vasp-analyzer-md.png" width="1600" height="1000" alt="VASP Analyzer’s MD page showing a graphene sheet, trajectory playback controls, and three time-series plots." loading="lazy"></a>
+        <figcaption><em>Inside the app.</em> The MD page pairs graphene trajectory playback with plots of temperature, total energy, and mean square displacement over time.</figcaption>
+      </figure>
+    </section>
     <section class="ruled" id="publications" aria-labelledby="pub-title">
       <h2 id="pub-title">Selected Publications</h2>
       <div class="columns paper">
@@ -63,24 +81,6 @@
         </article>
         <aside class="side"><p class="label">Full text</p><span>Read manuscript</span></aside>
       </div>
-    </section>
-    <section class="ruled" id="software" aria-labelledby="software-title">
-      <h2 id="software-title">Research Software I Developed</h2>
-      <div class="software">
-        <div>
-          <h3>VASP Analyzer</h3>
-          <p>VASP Analyzer reads VASP, Wannier90, and phonopy output and identifies which analyses the files support. You can edit crystal structures, see which atoms and orbitals contribute to an electronic band, and map charge density in 3D. For calculations that track atomic motion, you can follow bond lengths over time, animate phonon modes, or inspect energy barriers along reaction paths.</p>
-          <p class="links"><a href="https://github.com/b-mo1998/vasp-analyzer">View on GitHub</a><a href="https://github.com/b-mo1998/vasp-analyzer/releases">Releases</a></p>
-        </div>
-        <figure class="lattice software-lattice">
-        <img src="assets/graphene.png" width="1134" height="948" alt="Oblique view of a graphene honeycomb lattice. Two red arrows span a primitive cell.">
-        <figcaption><em>Graphene example depicted below.</em></figcaption>
-        </figure>
-      </div>
-      <figure class="screen">
-        <a href="assets/vasp-analyzer-md.png" aria-label="Open full-size screenshot of VASP Analyzer"><img src="assets/vasp-analyzer-md.png" width="1600" height="1000" alt="VASP Analyzer’s MD page showing a graphene sheet, trajectory playback controls, and three time-series plots." loading="lazy"></a>
-        <figcaption><em>Inside the app.</em> The MD page pairs graphene trajectory playback with plots of temperature, total energy, and mean square displacement over time.</figcaption>
-      </figure>
     </section>
   </main>
   <footer><span>Brandon Momanyi</span><a href="#top">Back to top</a></footer>
