@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#faf8f2">
+  <meta name="description" content="A personal research notebook on computational materials physics, selected publications, and VASP Analyzer.">
+  <title>Research notebook · Brandon Momanyi</title>
+  <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48 64x64">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#research">Skip to research</a>
+  <header class="mast" id="top">
+    <a class="signature" href="#top" aria-label="Brandon Momanyi homepage">Brandon Momanyi</a>
+    <p class="byline"><span>PhD Student, University of California, Irvine</span><a href="mailto:bmomanyi@uci.edu">bmomanyi@uci.edu</a></p>
+    <nav aria-label="Main navigation">
+      <a href="#current-research">Current Research</a><a href="#publications">Publications</a><a href="#software">Software</a><a href="documents/cv.pdf" aria-label="Curriculum Vitae">CV</a>
+    </nav>
+  </header>
+  <main>
+    <section class="intro" id="research" aria-labelledby="intro-title">
+      <div class="lead">
+        <p class="kicker">Computational materials physics</p>
+        <h1 id="intro-title">Materials From<br><i>First Principles</i></h1>
+        <p class="context">I use density functional theory (DFT) to study how atomic structure and chemistry shape the properties of materials. My projects span topology in layered crystals, spin selectivity in chiral carbon nanotubes, and defects in various materials. For larger systems, I combine DFT with machine-learned force fields and molecular dynamics.</p>
+        <p class="links"><a href="documents/cv.pdf">Curriculum Vitae</a><a href="https://github.com/b-mo1998/vasp-analyzer">VASP Analyzer on GitHub</a></p>
+      </div>
+      <figure class="lattice">
+        <img src="assets/nanotube.webp" alt="A graphite-colored carbon nanotube wraps around a copper-colored helical chain of tellurium atoms.">
+        <figcaption><em>A wire within a tube.</em> The orange tellurium helix sits inside a chiral carbon nanotube. We use this structure to study <a href="#nanotube-paper">chirality-induced spin selectivity (CISS)</a>.</figcaption>
+      </figure>
+    </section>
+    <section class="ruled" id="current-research" aria-labelledby="current-title">
+      <h2 id="current-title">Current Research</h2>
+      <h3>Neon on Amorphous Niobium Pentoxide</h3>
+      <div class="current-copy">
+        <p>I study how neon adsorption changes the local structure of amorphous Nb₂O₅. I’m interested in defects where atoms can tunnel between two nearly equivalent arrangements. These two-level systems can contribute to decoherence in superconducting quantum devices.</p>
+        <p>My work with machine-learned interatomic potentials includes NequIP and MACE. For the neon simulations shown here, I use NequIP to calculate forces within the oxide and fitted Lennard-Jones potentials for interactions involving neon. This lets me follow thousands of atoms during molecular dynamics simulations and track how the number of undercoordinated oxygen atoms changes with neon coverage.</p>
+      </div>
+      <figure class="screen">
+        <a href="assets/neon-oxide-model.png" aria-label="Open full-size neon and niobium oxide model figure"><img src="assets/neon-oxide-model.png" width="1900" height="915" loading="lazy" alt="A slice through the simulated surface shows neon above niobium and oxygen atoms. The adjacent graph shows the interaction potentials for neon with neon, niobium, and oxygen."></a>
+        <figcaption><em>A neon atom’s neighborhood.</em> The circles show the interaction ranges used in the simulation. The curves show how the energy of each neon pair interaction varies with separation.</figcaption>
+      </figure>
+    </section>
+    <section class="ruled" id="publications" aria-labelledby="pub-title">
+      <h2 id="pub-title">Selected Publications</h2>
+      <div class="columns paper">
+        <article id="nanotube-paper">
+          <p class="label">Currently under review</p>
+          <h3>Chiral Interference Controls Spin Transport in Te-Encapsulated Carbon Nanotubes</h3>
+          <p class="citation">Brandon Momanyi, Xiaozheng Fan, Yipeng An, and Ruqian Wu</p>
+          <p>Our density functional theory and quantum transport calculations predict that reversing the relative handedness of a tellurium helix and its carbon nanotube host reverses the preferred spin channel. The two configurations produce spin polarizations of similar magnitude (15–17%) and opposite sign. We call this effect chiral interference.</p>
+        </article>
+        <aside class="side"><p class="label">Full text</p><a href="documents/paper.pdf">Read manuscript</a></aside>
+      </div>
+      <div class="columns paper">
+        <article>
+          <p class="label">Currently under review</p>
+          <h3>Quantum Anomalous Hall Effect in Vanadium-Doped HfTe₅ Films</h3>
+          <p class="citation">Brandon Momanyi, Zhe Wang, Yinong Zhou, and Ruqian Wu</p>
+          <p>Our density functional theory calculations predict that replacing 12.5% of the hafnium atoms in bilayer HfTe₅ with vanadium drives a transition from a quantum spin Hall insulator to a ferromagnetic Chern insulator. We calculate a direct band gap of 38 meV at Γ. Monte Carlo simulations estimate a Curie temperature of 6–8 K.</p>
+        </article>
+        <aside class="side"><p class="label">Full text</p><span>Read manuscript</span></aside>
+      </div>
+    </section>
+    <section class="ruled" id="software" aria-labelledby="software-title">
+      <h2 id="software-title">Research Software I Developed</h2>
+      <div class="software">
+        <div>
+          <h3>VASP Analyzer</h3>
+          <p>VASP Analyzer reads VASP, Wannier90, and phonopy output and identifies which analyses the files support. You can edit crystal structures, see which atoms and orbitals contribute to an electronic band, and map charge density in 3D. For calculations that track atomic motion, you can follow bond lengths over time, animate phonon modes, or inspect energy barriers along reaction paths.</p>
+          <p class="links"><a href="https://github.com/b-mo1998/vasp-analyzer">View on GitHub</a><a href="https://github.com/b-mo1998/vasp-analyzer/releases">Releases</a></p>
+        </div>
+        <figure class="lattice software-lattice">
+        <img src="assets/graphene.png" width="1134" height="948" alt="Oblique view of a graphene honeycomb lattice. Two red arrows span a primitive cell.">
+        <figcaption><em>Graphene example depicted below.</em></figcaption>
+        </figure>
+      </div>
+      <figure class="screen">
+        <a href="assets/vasp-analyzer-md.png" aria-label="Open full-size screenshot of VASP Analyzer"><img src="assets/vasp-analyzer-md.png" width="1600" height="1000" alt="VASP Analyzer’s MD page showing a graphene sheet, trajectory playback controls, and three time-series plots." loading="lazy"></a>
+        <figcaption><em>Inside the app.</em> The MD page pairs graphene trajectory playback with plots of temperature, total energy, and mean square displacement over time.</figcaption>
+      </figure>
+    </section>
+  </main>
+  <footer><span>Brandon Momanyi</span><a href="#top">Back to top</a></footer>
+</body>
+</html>
